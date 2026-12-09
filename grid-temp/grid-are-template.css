@@ -1,0 +1,88 @@
+body{
+    background: #24262b;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    padding: 30px;
+}
+
+
+
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: auto repeat(6, 170px) auto;
+    margin-bottom: 40px;
+    gap: 15px;
+    border: 2px purple solid;
+}
+
+.item{
+    border-radius: 10px;
+    margin:5px;
+    padding:10px;
+    font-size:24px;
+    font-weight: bold;
+    text-align: left;
+}
+
+
+.item-1{background: red;}
+.item-2{background: orchid;}
+.item-3{background: blue;}
+.item-4{background: hotpink;}
+.item-5{background: green;}
+.item-6{background: peru;}
+.item-7{background: yellowgreen;}
+.item-8{background: black;}
+.item-9{background: saddlebrown;}
+.item-10{background: gold;}
+
+
+
+
+
+
+.item-9 {
+    grid-area: 1 / 1 / 2 / -1;
+}
+
+.item-1 {
+    grid-area: 2 / 1 / 8 / 6;
+}
+
+.item-2 {
+    grid-area: 2 / 6 / 5 / 9;
+}
+
+.item-3 {
+    grid-area: 5 / -8 / 8 / 9;
+}
+
+.item-4 {
+    grid-area: 2 / 9 / 4 / 13;
+}
+
+.item-5 {
+    grid-area: 4 / 9 / 6 / 11;
+}
+
+.item-6 {
+    grid-area: 4 / 11 / 8 / 13;
+}
+
+.item-7 {
+    grid-area: 6 / 8 / 8 / 12;
+}
+
+.item-8 {
+    grid-area: 4 / 5 / 6 / 8;
+}
+.item-9 {
+    grid-area: 1 / 1 / 2 / -1;
+}
+
+.item-10 {
+    grid-area: 8 / 1 / 10 / -1;
+}
